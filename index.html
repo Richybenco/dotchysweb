@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="//dotchysweb//">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Dotchys - Conecta puntos y desafía tu mente.">
+
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Dotchys">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Dotchys</title>
+  <link rel="manifest" href="manifest.json">
+
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8887980314186674"
+     crossorigin="anonymous"></script>
+
+  <style>
+    body {
+      background-color: #121212;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      width: 100vw;
+      height: 100vh;
+    }
+
+    /* Contenedor para banners en Web si decides usarlos */
+    #ad-bottom-container {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 999; /* Por encima del canvas de Flutter */
+      display: none; /* Se activa desde Flutter */
+    }
+  </style>
+
+  <script>
+    // --- JS INTEROP PARA FLUTTER ---
+    
+    // Función para mostrar anuncios automáticos o inicializar H5
+    window.showWebAd = function(type) {
+      console.log("Dotchys Ads: Solicitando anuncio tipo " + type);
+      
+      // Si usas AdSense Engine para juegos (H5):
+      if (typeof adBreak === 'function') {
+        adBreak({
+          type: type, // 'next' o 'reward'
+          name: 'dotchys_ad',
+          beforeAd: () => { console.log("Pausando juego..."); },
+          afterAd: () => { console.log("Reanudando juego..."); },
+          adDismissed: () => { console.log("Anuncio saltado"); },
+          adViewed: () => { console.log("Anuncio completado"); }
+        });
+      } else {
+        // Fallback: Si no tienes H5 habilitado, intentamos forzar el auto-ad
+        (adsbygoogle = window.adsbygoogle || []).push({});
+        console.warn("H5 Ads no detectado, usando AdSense estándar.");
+      }
+    };
+
+    // Función para controlar la visibilidad del banner desde Flutter
+    window.toggleWebBanner = function(show) {
+      const container = document.getElementById('ad-bottom-container');
+      if (container) {
+        container.style.display = show ? 'block' : 'none';
+      }
+    };
+  </script>
+</head>
+<body>
+  
+  <div id="ad-bottom-container">
+    <ins class="adsbygoogle"
+         style="display:inline-block;width:320px;height:50px"
+         data-ad-client="ca-pub-8887980314186674"
+         data-ad-slot="2349699537"></ins>
+    <script>
+         (adsbygoogle = window.adsbygoogle || []).push({});
+    </script>
+  </div>
+
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
