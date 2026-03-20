@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "114733044777",
+    "project_id": "dotchys-51b81",
+    "storage_bucket": "dotchys-51b81.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:114733044777:android:c3750066bb1a96a293f838",
+        "android_client_info": {
+          "package_name": "com.fabchys.dotchys"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCM_nfAmb3ZgrbEt-MB3qbyZaFApVssiiE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

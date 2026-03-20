@@ -1,0 +1,12 @@
+
+     
+      // --- SKINS PREMIUM (PAGO REAL) ---
+      {
+        "id": "gold_king", 
+        "name": "Rey Dorado Premium", 
+        "price": 0, 
+        "unlock_type": "money",
+        "price_label": "\$1.00 USD",
+        "product_id": "skin_gold_king_premium", // ID configurado en Play Console
+        "requiredAds": 0 
+      },

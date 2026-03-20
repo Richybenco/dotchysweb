@@ -1,0 +1,92 @@
+{
+  "project_info": {
+    "project_number": "114733044777",
+    "project_id": "dotchys-51b81",
+    "storage_bucket": "dotchys-51b81.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:114733044777:android:c3750066bb1a96a293f838",
+        "android_client_info": {
+          "package_name": "com.fabchys.dotchys"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "114733044777-9dvkvngneppt0chb7m8uo7e76i3of935.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fabchys.dotchys",
+            "certificate_hash": "c4d8ee770be7cd9e4d846f80e5cb716a28788a0e"
+          }
+        },
+        {
+          "client_id": "114733044777-f6ttjv12cd7mp1lqkhnq2ighclncjqor.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fabchys.dotchys",
+            "certificate_hash": "76a317a99a49ff9e6eb865ac0d4882fe91aea63d"
+          }
+        },
+        {
+          "client_id": "114733044777-5m3v5hg13vr953fsud4vajkjbhgnauhd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCM_nfAmb3ZgrbEt-MB3qbyZaFApVssiiE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "114733044777-5m3v5hg13vr953fsud4vajkjbhgnauhd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:114733044777:android:8921a3f5971e5b5793f838",
+        "android_client_info": {
+          "package_name": "com.fabchys.frutchys"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "114733044777-8n5kvadm3ond3celm9qua9h52ji6lh33.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fabchys.frutchys",
+            "certificate_hash": "76a317a99a49ff9e6eb865ac0d4882fe91aea63d"
+          }
+        },
+        {
+          "client_id": "114733044777-5m3v5hg13vr953fsud4vajkjbhgnauhd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCM_nfAmb3ZgrbEt-MB3qbyZaFApVssiiE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "114733044777-5m3v5hg13vr953fsud4vajkjbhgnauhd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
